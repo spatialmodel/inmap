@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/spatialmodel/inmap,39,25
+/spatialmodel/inmap/releases,12,9
+/spatialmodel/inmap/releases/tag/v1.9.6,7,5
+/spatialmodel/inmap/blob/master/README.md,5,5
+/spatialmodel/inmap/blob/master/LICENSE.txt,4,4
+/spatialmodel/inmap/blob/master/cmd/inmap/configExample.toml,4,1
+/spatialmodel/inmap/deployments/github-pages,3,2
+/spatialmodel/inmap/tree/master/cmd/inmap,3,2
+/spatialmodel/inmap/blob/master/docs/cmd/inmap.md,2,2
+/spatialmodel/inmap/blob/master/geoschem.go,2,2
