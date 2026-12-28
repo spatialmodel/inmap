@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/spatialmodel/inmap,32,21
+/spatialmodel/inmap/releases,20,15
+/spatialmodel/inmap/issues,14,2
+/spatialmodel/inmap/pulls,7,1
+/spatialmodel/inmap/releases/tag/v1.9.6,6,4
+/spatialmodel/inmap/tree/v1.9.0,5,1
+/spatialmodel/inmap/blob/master/README.md,4,4
+/spatialmodel/inmap/blob/master/docs/output_options.md,3,3
+/spatialmodel/inmap/blob/v1.9.0/testdata.go,3,3
+/spatialmodel/inmap/blob/v1.9.0/vargrid.go,3,3
